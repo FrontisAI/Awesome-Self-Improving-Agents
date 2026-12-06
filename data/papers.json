@@ -6760,5 +6760,19 @@
     "code_url": "https://github.com/iSEngLab/Learn-from-Repair-Experience",
     "sources": ["arxiv"],
     "arxiv_id": "2605.30105"
+  },
+  {
+    "id": "arxiv:2611.14505",
+    "name": "Continual-ARC",
+    "title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
+    "authors": [],
+    "published_at": "2026-11",
+    "updated_at": null,
+    "added_at": "2026-12-06",
+    "chapter": "evaluation",
+    "paper_url": "https://arxiv.org/abs/2611.14505",
+    "code_url": "https://github.com/unifyai/continual-arc",
+    "sources": ["arxiv"],
+    "arxiv_id": "2611.14505"
   }
 ]
