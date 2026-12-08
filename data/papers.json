@@ -6760,5 +6760,19 @@
     "code_url": "https://github.com/iSEngLab/Learn-from-Repair-Experience",
     "sources": ["arxiv"],
     "arxiv_id": "2605.30105"
+  },
+  {
+    "id": "arxiv:2612.07814",
+    "name": "Feynman-0 Flash",
+    "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+    "authors": [],
+    "published_at": "2026-12",
+    "updated_at": null,
+    "added_at": "2026-12-08",
+    "chapter": "agent-rl",
+    "paper_url": "https://arxiv.org/abs/2612.07814",
+    "code_url": "",
+    "sources": ["arxiv"],
+    "arxiv_id": "2612.07814"
   }
 ]
