@@ -336,6 +336,22 @@
     "arxiv_id": "2204.01691"
   },
   {
+    "id": "arxiv:2609.35530",
+    "name": "AutoRef",
+    "title": "AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation",
+    "authors": [],
+    "published_at": "2026-09",
+    "updated_at": null,
+    "added_at": "2026-12-21",
+    "chapter": "harness",
+    "paper_url": "https://arxiv.org/abs/2609.35530",
+    "code_url": "https://github.com/KuOnoda/AutoRef",
+    "sources": [
+      "arxiv"
+    ],
+    "arxiv_id": "2609.35530"
+  },
+  {
     "id": "arxiv:2609.32423",
     "name": "PluginRSI",
     "title": "PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins",
