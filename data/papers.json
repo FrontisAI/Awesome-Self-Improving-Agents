@@ -1,5 +1,45 @@
 [
   {
+    "id": "arxiv:2612.15369",
+    "name": "Learning to Share, Not to Reason",
+    "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+    "authors": [
+      "Di Zhu",
+      "Zihan Chen",
+      "Lei Nico Zheng"
+    ],
+    "published_at": "2026-12",
+    "updated_at": null,
+    "added_at": "2026-12-26",
+    "chapter": "evaluation",
+    "paper_url": "https://arxiv.org/abs/2612.15369",
+    "code_url": "https://github.com/dgtql/rci-learning-to-share",
+    "sources": [
+      "arxiv"
+    ],
+    "arxiv_id": "2612.15369"
+  },
+  {
+    "id": "arxiv:2610.27610",
+    "name": "Auditing the Product, Not the Recursion",
+    "title": "Auditing the Product, Not the Recursion: The Evaluation Evidence Behind Recursive Self-Improvement Claims",
+    "authors": [
+      "Zihan Chen",
+      "Di Zhu",
+      "Lei Nico Zheng"
+    ],
+    "published_at": "2026-10",
+    "updated_at": null,
+    "added_at": "2026-12-26",
+    "chapter": "evaluation",
+    "paper_url": "https://arxiv.org/abs/2610.27610",
+    "code_url": "",
+    "sources": [
+      "arxiv"
+    ],
+    "arxiv_id": "2610.27610"
+  },
+  {
     "id": "arxiv:2610.21082",
     "name": "SciPIvot",
     "title": "SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents",
